@@ -1,11 +1,11 @@
 /* Houston TX HVAC Repair — Love Air Conditioning Company brand
-   Tokens taken from live loveair.net (WP/Beaver Builder) + official logo PNG.
+   Tokens taken from the live Love Air site (WP/Beaver Builder) + official logo PNG.
    Primary navy #00014d (--wp--preset--color--fl-heading-text, section fills)
    Accent/CTA pink #f04999 (--fl-accent-hover; 24-HOUR / CALL / SCHEDULE SERVICE)
-   Hover pink #ca296a (loveair.net layout CSS)
+   Hover pink #ca296a (Love Air layout CSS)
    Cyan #24d7ff (logo outline + layout CSS)
    Body bg #f2f2f2 (--fl-body-bg) · text #212529 (--fl-body-text)
-   Header white like loveair.net. --amber kept as the pink token so existing rules map. */
+   Header white like the Love Air site. --amber kept as the pink token so existing rules map. */
 
 :root {
   --navy: #00014d;
@@ -82,7 +82,7 @@ a:hover {
   text-decoration: underline;
 }
 
-/* Site nav — white header like loveair.net */
+/* Site nav — white header like the Love Air site */
 .site-nav {
   background: var(--white);
   border-bottom: 1px solid var(--border);
@@ -360,6 +360,19 @@ a:hover {
 .cta-button.secondary:hover {
   background: rgba(255, 255, 255, 0.1);
   border-color: var(--white);
+}
+
+/* Hero secondaries sit on navy: white type and border, readable hover. */
+.page-hero .cta-button.secondary {
+  border-color: var(--white);
+  color: var(--white);
+}
+
+.page-hero .cta-button.secondary:hover,
+.page-hero .cta-button.secondary:focus-visible {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: var(--white);
+  color: var(--white);
 }
 
 .cta-row {

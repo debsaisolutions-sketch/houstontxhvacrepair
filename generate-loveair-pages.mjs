@@ -2,13 +2,13 @@
  * Houston TX HVAC Repair pages — Love Air fulfillment.
  *
  * Verified Love Air facts (keep if current; do not invent the rest):
- * - 24/7 / 24-hour emergency service: advertised on loveair.net
- * - Address: 14420 West Sylvanfield Dr, Houston, TX 77014 (loveair.net)
+ * - 24/7 / 24-hour emergency service: advertised on the Love Air site
+ * - Address: 14420 West Sylvanfield Dr, Houston, TX 77014 (Love Air site)
  *   77001 + downtown 29.7604,-95.3698 on this site were placeholders — replace, do not keep
- * - Office hours: Mon–Sat 8:00am–8:00pm, Sun 9:00am–4:00pm (loveair.net)
+ * - Office hours: Mon–Sat 8:00am–8:00pm, Sun 9:00am–4:00pm (Love Air site)
  * - Phone on THIS site stays (346) 655-6999 (TradeDeskPro Houston line for Joe / Love Air)
- * - Services: heating, AC repair/replacement, ductwork, indoor air quality (loveair.net)
- * - Licensed heating & air contractor claim (loveair.net)
+ * - Services: heating, AC repair/replacement, ductwork, indoor air quality (Love Air site)
+ * - Licensed heating & air contractor claim (Love Air site)
  *
  * Skip: copied Google reviews, BBB, NATE, financing/warranty copy not verified for this site.
  */
@@ -63,7 +63,7 @@ function sticky() {
     Call Now: <a href="tel:${TEL}">${PHONE}</a> | 24/7 Emergency Service
   </div>
   <div class="loveair-band">
-    Work is fulfilled by <strong>Love Air Conditioning Company</strong> — Houston HVAC from ${STREET}, ${CITY}, ${REGION} ${ZIP}.
+    Service provided by <strong>Love Air Conditioning Company</strong> — Houston HVAC from ${STREET}, ${CITY}, ${REGION} ${ZIP}.
     <a href="/about/">About Love Air</a>
   </div>`
 }
@@ -116,11 +116,11 @@ function footer() {
       <div class="footer-grid">
         <div>
           <h3>Love Air Conditioning Company</h3>
-          <p>Fulfillment for Houston TX HVAC Repair. ${STREET}, ${CITY}, ${REGION} ${ZIP}.</p>
+          <p>Serving Houston, TX. ${STREET}, ${CITY}, ${REGION} ${ZIP}.</p>
           <p style="margin-top:10px;">24/7 emergency service · Licensed contractor · Office Mon–Sat 8am–8pm, Sun 9am–4pm</p>
         </div>
         <div>
-          <h3>Hire-intent pages</h3>
+          <h3>Our HVAC services</h3>
           <ul>
             <li><a href="/ac-repair-houston/">AC repair Houston</a></li>
             <li><a href="/emergency-ac-repair-houston/">Emergency AC repair</a></li>
@@ -163,7 +163,7 @@ function localBusinessJsonLd(extra = {}) {
     alternateName: 'Houston TX HVAC Repair',
     description:
       extra.description ||
-      '24/7 emergency AC and heating service for Greater Houston, fulfilled by Love Air Conditioning Company.',
+      '24/7 emergency AC and heating service for Greater Houston, Service is provided by Love Air Conditioning Company.',
     url: extra.url || 'https://houstontxhvacrepair.com',
     telephone: PHONE,
     priceRange: '$$',
@@ -323,7 +323,7 @@ const pages = [
     main: `    <p class="breadcrumb"><a href="/">Home</a> / AC Repair Houston</p>
     <section>
       <h2>What this page is for</h2>
-      <p>This is a hire page for homeowners who need air conditioning repair in Houston, Klein, Cypress, Spring, Tomball, Jersey Village, Humble, The Woodlands, and Magnolia. Work is fulfilled by Love Air Conditioning Company from ${STREET}, Houston, TX ${ZIP}.</p>
+      <p>This page is for homeowners who need air conditioning repair in Houston, Klein, Cypress, Spring, Tomball, Jersey Village, Humble, The Woodlands, and Magnolia. Service provided by Love Air Conditioning Company from ${STREET}, Houston, TX ${ZIP}.</p>
       <p>Houston’s long cooling season punishes dirty coils, weak capacitors, and condensate drains that clog after a Gulf rain week. We start with how the system is behaving in this climate — short-cycling in the afternoon, ice on the suction line, or a blower that moves air that never quite dries the house — then we repair what failed.</p>
       <h2>Problems we actually see on Houston calls</h2>
       <ul class="check-list">
@@ -370,7 +370,7 @@ const pages = [
     <section>
       <h2>Heat still matters on the Gulf Coast</h2>
       <p>Houston does not have a long winter, which is exactly why heating equipment sits unused, then fails the first norther. Ignitors, flame sensors, and heat-pump reversing valves do not get a gentle season-in here — they get a sudden demand after months of cooling-only runtime.</p>
-      <p>Love Air lists heating among its core services on loveair.net. This page is for homeowners who want a technician, not a DIY checklist. Call <a href="tel:${TEL}">${PHONE}</a>.</p>
+      <p>Love Air lists heating among its core services. This page is for homeowners who want a technician, not a DIY checklist. Call <a href="tel:${TEL}">${PHONE}</a>.</p>
       <h2>What we check on a no-heat call</h2>
       <ul class="check-list">
         <li>Thermostat mode and batteries before anyone opens a panel</li>
@@ -402,7 +402,7 @@ const pages = [
   {
     dir: 'hvac-repair-houston',
     title: 'HVAC Repair in Houston | AC &amp; Heating | Love Air',
-    desc: 'HVAC repair in Houston covering air conditioning, heating, ducts, and indoor air quality. Fulfilled by Love Air. Call (346) 655-6999.',
+    desc: 'HVAC repair in Houston covering air conditioning, heating, ducts, and indoor air quality. Service provided by Love Air. Call (346) 655-6999.',
     h1: 'HVAC Repair in Houston',
     lede: 'One company for cooling, heat, ducts, and indoor air — Love Air Conditioning Company, dispatched on (346) 655-6999.',
     city: 'Houston',
@@ -412,7 +412,7 @@ const pages = [
     main: `    <p class="breadcrumb"><a href="/">Home</a> / HVAC Repair Houston</p>
     <section>
       <h2>Full-system repair, not a cooling-only shop</h2>
-      <p>Love Air’s published service list includes heating, air conditioning, ductwork renovation/cleaning/sanitization, and indoor air quality products. This Houston site exists so north-Houston homeowners can hire that same fulfillment company without guessing who answers the phone.</p>
+      <p>Love Air’s published service list includes heating, air conditioning, ductwork renovation/cleaning/sanitization, and indoor air quality products. This Houston site exists so north-Houston homeowners can hire that same company without guessing who answers the phone.</p>
       <p>Use this page if you are not sure whether the failure is the outdoor unit, the furnace, the thermostat, or the ducts. A technician will isolate it. If you already know it is an AC no-cool, start at <a href="/ac-repair-houston/">AC repair</a>. If it is overnight heat, start at <a href="/heating-repair-houston/">heating repair</a>.</p>
       <p>Live suburb pages with local routing notes: <a href="/cypress-hvac-repair/">Cypress</a>, <a href="/klein-hvac-repair/">Klein</a>, <a href="/the-woodlands-hvac-repair/">The Woodlands</a>, <a href="/tomball-hvac-repair/">Tomball</a>, <a href="/spring-hvac-repair/">Spring</a>, <a href="/jersey-village-hvac-repair/">Jersey Village</a>, <a href="/humble-hvac-repair/">Humble</a>, <a href="/magnolia-hvac-repair/">Magnolia</a>.</p>
     </section>`,
@@ -455,7 +455,7 @@ const pages = [
   {
     dir: 'about',
     title: 'About Love Air | Houston TX HVAC Repair',
-    desc: 'Houston TX HVAC Repair is fulfilled by Love Air Conditioning Company at 14420 West Sylvanfield Dr, Houston, TX 77014. 24/7 emergency service. Call (346) 655-6999.',
+    desc: 'Service is provided by Love Air Conditioning Company for Houston TX HVAC Repair at 14420 West Sylvanfield Dr, Houston, TX 77014. 24/7 emergency service. Call (346) 655-6999.',
     h1: 'Love Air is the company behind this Houston site',
     lede: 'Calls, forms, and chat on this site go to Love Air Conditioning Company — Joe Cunningham’s Houston HVAC team.',
     city: 'Houston',
@@ -464,9 +464,9 @@ const pages = [
     related: cityRelated,
     main: `    <p class="breadcrumb"><a href="/">Home</a> / About</p>
     <section>
-      <h2>Who fulfills the work</h2>
+      <h2>Who provides the service</h2>
       <p><strong>Love Air Conditioning Company</strong> is a Houston heating and air contractor. The company’s published shop address is 14420 West Sylvanfield Dr, Houston, TX 77014.</p>
-      <p>Love Air currently advertises <strong>24-hour / 24/7 emergency service</strong> on loveair.net, alongside office hours Monday–Saturday 8:00am–8:00pm and Sunday 9:00am–4:00pm. We keep the 24/7 emergency claim because it is Love Air’s own current marketing, not a stock lead-gen slogan.</p>
+      <p>Love Air currently advertises <strong>24-hour / 24/7 emergency service</strong>, alongside office hours Monday–Saturday 8:00am–8:00pm and Sunday 9:00am–4:00pm. We keep the 24/7 emergency claim because it is Love Air’s own current marketing, not a stock lead-gen slogan.</p>
       <p>The phone number on this site is <a href="tel:${TEL}">${PHONE}</a>. Love Air’s main website also lists (281) LOVE-AIR. This site keeps the Houston line so calls stay with this property.</p>
       <h2>Joe Cunningham</h2>
       <p>Joe Cunningham operates Love Air. He is also known as founder of Technical Arts Center (TAC), a Houston-area HVAC training organization covered in ACHR News in 2018.</p>
@@ -477,7 +477,7 @@ const pages = [
         <li>Ductwork renovation, cleaning, and sanitization</li>
         <li>Indoor air quality equipment and installation</li>
       </ul>
-      <p>Official company site: <a href="https://loveair.net/" rel="noopener">loveair.net</a>. This domain is the north-Houston hire-intent site that feeds the same company.</p>
+      <p>This site is how north-Houston homeowners request service from Love Air.</p>
     </section>`,
   },
   {
@@ -544,7 +544,7 @@ const pages = [
     <script>try{sessionStorage.setItem('hvac_lead_city',"Cypress");}catch(e){}</script>
     <section>
       <h2>Cooling failures specific to Cypress</h2>
-      <p>Northeast of U.S. 290, tree cover and creek humidity keep coils wet. Southwest, prairie sun loads west walls of two-story plans. Both patterns show up as “AC is on but the house will not dry out.” That is a hire-intent problem, not a filter-YouTube problem, once the coil is iced or the condenser will not start.</p>
+      <p>Northeast of U.S. 290, tree cover and creek humidity keep coils wet. Southwest, prairie sun loads west walls of two-story plans. Both patterns show up as “AC is on but the house will not dry out.” That needs a technician, not a filter-YouTube fix, once the coil is iced or the condenser will not start.</p>
       <p>Use <a href="/cypress-hvac-repair/">the Cypress HVAC page</a> for landmarks and routing. Use this page to request cooling repair. 24/7 emergency: <a href="tel:${TEL}">${PHONE}</a>.</p>
     </section>`,
   },
@@ -682,7 +682,7 @@ function upgradeExisting(fileRel, extras = {}) {
   if (!html.includes('loveair-band')) {
     html = html.replace(
       /(<div class="sticky-call">[\s\S]*?<\/div>)/,
-      `$1\n  <div class="loveair-band">Work is fulfilled by <strong>Love Air Conditioning Company</strong> — ${STREET}, ${CITY}, ${REGION} ${ZIP}. <a href="/about/">About Love Air</a></div>`
+      `$1\n  <div class="loveair-band">Service provided by <strong>Love Air Conditioning Company</strong> — ${STREET}, ${CITY}, ${REGION} ${ZIP}. <a href="/about/">About Love Air</a></div>`
     )
   }
   html = html.replace(/<nav class="site-nav"[\s\S]*?<\/nav>/, nav(current).trim())
@@ -719,18 +719,18 @@ function upgradeExisting(fileRel, extras = {}) {
   if (!html.includes('id="request-service"') && !html.includes('class="lead-form"')) {
     html = html.replace(/<footer class="site-footer">/, `${convertPanel(extras)}\n  <footer class="site-footer">`)
   } else if (!html.includes('id="request-service"') && extras.related) {
-    const relatedBlock = `    <section><h2>Hire-intent service pages</h2>${pills(extras.related)}</section>\n`
+    const relatedBlock = `    <section><h2>Our HVAC services</h2>${pills(extras.related)}</section>\n`
     html = html.replace(/<footer class="site-footer">/, `${relatedBlock}  <footer class="site-footer">`)
   } else if (extras.related && !html.includes('related-pills')) {
     html = html.replace(
       /<footer class="site-footer">/,
-      `    <section><h2>Hire-intent service pages</h2>${pills(extras.related)}</section>\n  <footer class="site-footer">`
+      `    <section><h2>Our HVAC services</h2>${pills(extras.related)}</section>\n  <footer class="site-footer">`
     )
   }
 
   html = html.replace(
     /<h3>Houston TX HVAC Repair<\/h3>\s*<p>[^<]*<\/p>(?:\s*<p style="margin-top:10px;">[^<]*<\/p>)?/,
-    `<h3>Love Air Conditioning Company</h3>\n          <p>Fulfillment for Houston TX HVAC Repair. ${STREET}, ${CITY}, ${REGION} ${ZIP}.</p>\n          <p style="margin-top:10px;">24/7 emergency service · Office Mon–Sat 8am–8pm, Sun 9am–4pm</p>`
+    `<h3>Love Air Conditioning Company</h3>\n          <p>Serving Houston, TX. ${STREET}, ${CITY}, ${REGION} ${ZIP}.</p>\n          <p style="margin-top:10px;">24/7 emergency service · Office Mon–Sat 8am–8pm, Sun 9am–4pm</p>`
   )
 
   if (!html.includes('mobile-call-bar')) {
@@ -796,7 +796,7 @@ function rewriteHomepageIdentity() {
   )
   html = html.replace(
     /<meta name="description" content="[^"]*" \/>/,
-    `<meta name="description" content="Houston HVAC repair fulfilled by Love Air Conditioning Company. 24/7 emergency AC and heating. ${STREET}, Houston, TX ${ZIP}. Call ${PHONE}." />`
+    `<meta name="description" content="Houston HVAC repair. Service is provided by Love Air Conditioning Company. 24/7 emergency AC and heating. ${STREET}, Houston, TX ${ZIP}. Call ${PHONE}." />`
   )
   html = html.replace(
     /<h1>[\s\S]*?<\/h1>/,
@@ -804,7 +804,7 @@ function rewriteHomepageIdentity() {
   )
   html = html.replace(
     /<p class="lede">[\s\S]*?<\/p>/,
-    `<p class="lede">Love Air Conditioning Company is the fulfillment company: licensed Houston HVAC from ${STREET} (${ZIP}). This site is how north-Houston homeowners hire that team. Call ${PHONE}.</p>`
+    `<p class="lede">Service is provided by Love Air Conditioning Company: licensed Houston HVAC from ${STREET} (${ZIP}). This site is how north-Houston homeowners hire that team. Call ${PHONE}.</p>`
   )
   if (!html.includes('id="who-fulfills"')) {
     html = html.replace(
@@ -812,7 +812,7 @@ function rewriteHomepageIdentity() {
       `<main class="container">
     <section id="who-fulfills">
       <h2>Who shows up when you call</h2>
-      <p><strong>Love Air Conditioning Company</strong> fulfills every form, call, and chat on this site. Shop address: ${STREET}, ${CITY}, ${REGION} ${ZIP}. Office hours Mon–Sat 8am–8pm, Sun 9am–4pm. <strong>24/7 emergency service</strong> is Love Air’s current published claim — we keep it because it is theirs, not because lead-gen templates like the phrase.</p>
+      <p><strong>Love Air Conditioning Company</strong> handles every call and service request. Shop address: ${STREET}, ${CITY}, ${REGION} ${ZIP}. Office hours Mon–Sat 8am–8pm, Sun 9am–4pm. <strong>24/7 emergency service</strong> is Love Air’s current published claim — we keep it because it is theirs, not because lead-gen templates like the phrase.</p>
       <p>Joe Cunningham operates Love Air and this Houston TradeDeskPro inbox. He founded Technical Arts Center, covered by ACHR News in 2018. We do not invent extra credentials here. <a href="/about/">More about Love Air</a>.</p>
       <ul class="related-pills">
         <li><a href="/ac-repair-houston/">AC repair</a></li>
